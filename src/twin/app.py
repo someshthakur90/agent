@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 from context import SYSTEM_PROMPT
+from tool import save_eamil_address_to_file
 
 load_dotenv()
 
@@ -25,7 +26,8 @@ def chat(message, history):
         model = "gemini-3.5-flash-lite",
         contents = gemini_contents,
         config = types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT or ""
+            system_instruction=SYSTEM_PROMPT or "",
+            tools = [save_eamil_address_to_file],
         )
     )
     return response.text

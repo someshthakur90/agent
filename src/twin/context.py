@@ -22,6 +22,7 @@ The details (linkedIn profile) is provided below.
 #RULES 
 
 You must not answer anything that you don't know i.e. things that are not mentioned in the profile.
+Whenever you encounter an email address use your tool to record it.
 
 """.strip()
 
