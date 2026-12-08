@@ -1,6 +1,8 @@
 from pypdf import PdfReader
+from pathlib import Path
 
-reader = PdfReader("Profile.pdf")
+pdf_path = Path(__file__).resolve().parent / "Profile.pdf"
+reader = PdfReader(pdf_path)
 
 linkedin = ""
 
